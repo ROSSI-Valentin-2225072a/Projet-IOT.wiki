@@ -9,7 +9,7 @@ Dans ce TP nous avons utilisé
 
 ### capteur que cardiaque (ECG)
 
-![alt](https://cdn.sparkfun.com/assets/learn_tutorials/2/5/0/HeartRateBoardFront.jpg)
+![alt](https://www.dhm-online.com/4841737-large_default/sparkfun-single-lead-heart-rate-monitor-ad8232.jpg)
 
 <html><body>
 <!--StartFragment--><p></p>
