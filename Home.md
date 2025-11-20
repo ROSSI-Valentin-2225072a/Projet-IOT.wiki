@@ -19,26 +19,26 @@ Le composant et ses branchement:
 Par conséquent:
 
 * Board Label | Arduino Connection
-* D/T | SDA
-* C/R | SCL
-* GRD | GND
-* VCC | 5V
+* D/T         | SDA
+* C/R         | SCL
+* GRD         | GND
+* VCC         | 5V
 
 <img src="https://media.discordapp.net/attachments/1417201872288088106/1440984222750740491/IMG_20251120_093507.jpg?ex=692024a2&is=691ed322&hm=8de38d53ded39c7dd9e95d5b033d1ba61acd6299a8e53284b5f74db40b46493e&=&format=webp&width=788&height=1050" alt="" width="600" height="600">
 
 [La documentation du capteur ci-dessus](https://www.dfrobot.com/product-2529.html)
 
-### capteur que cardiaque (ECG)
+### Capteur cardiaque (ECG)
 
 ![alt](https://www.dhm-online.com/4841737-large_default/sparkfun-single-lead-heart-rate-monitor-ad8232.jpg)
 
-* Board Label | Pin Function | Arduino Connection
-* GND | Ground | GND
-* 3.3v | 3.3v Power Supply | 3.3v
-* OUTPUT | Output Signal | A0
-* LO- | Leads-off Detect - | 11
-* LO+ | Leads-off Detect + | 10
-* SDN | Shutdown | Not used
+* Board Label | Pin Function      | Arduino Connection
+* GND         | Ground            | GND
+* 3.3v        | 3.3v Power Supply | 3.3v
+* OUTPUT      | Output Signal     | A0
+* LO-         | Leads-off Detect -| 11
+* LO+         | Leads-off Detect +| 10
+* SDN         | Shutdown          | Not used
 
 
 
