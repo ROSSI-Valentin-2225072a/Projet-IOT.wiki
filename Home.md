@@ -30,7 +30,7 @@ Par conséquent:
 
 ### Capteur cardiaque (ECG)
 
-![alt](https://www.dhm-online.com/4841737-large_default/sparkfun-single-lead-heart-rate-monitor-ad8232.jpg)
+<img src="https://www.dhm-online.com/4841737-large_default/sparkfun-single-lead-heart-rate-monitor-ad8232.jpg" alt="" width="600" height="600">
 
 * Board Label | Pin Function      | Arduino Connection
 * GND         | Ground            | GND
@@ -44,3 +44,4 @@ Par conséquent:
 
 [La documentation du capteur présenté ci-dessus](https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all)
 
+## Les branchements intermedière
