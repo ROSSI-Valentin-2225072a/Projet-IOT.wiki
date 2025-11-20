@@ -10,8 +10,27 @@ Dans ce TP nous avons utilisé un oxymetre de poul/capteur cardiaque et un capeu
 Ce capteur nous fournie une donner sur la SPO2, c'est a dire la proportion de 02 présente dans le sang ainsi que le rythme cardiaque.
 Le composant sans les branchement est le suivant :
 ![alt](https://cdn1.botland.store/109008-large_default/gravity-max30102-heart-rate-and-oximeter-sensor-dfrobot-sen0518.jpg)
+
+Afin de le connecter a l’Arduino, il a fallut le brancher a ce dernier. 
 Le composant et ses branchement:
 ![alt](https://dfimg.dfrobot.com/enshop/image/data/SEN0518/Connection-Diagram-w-Arduino_0x0.png.webp)
+
+Par conséquent:
+
+<html><body>
+<!--StartFragment--><p></p>
+
+<p></p><center><p></p>
+
+* Board Label | Arduino Connection
+* D/T | SDA
+* C/R | SCL
+* GRD | GND
+* VCC | 5V
+
+</center><!--EndFragment-->
+</body>
+</html>
 
 ![alt](https://media.discordapp.net/attachments/1417201872288088106/1440984222750740491/IMG_20251120_093507.jpg?ex=692024a2&is=691ed322&hm=8de38d53ded39c7dd9e95d5b033d1ba61acd6299a8e53284b5f74db40b46493e&=&format=webp&width=788&height=1050)
 
