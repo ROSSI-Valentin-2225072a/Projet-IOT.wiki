@@ -50,11 +50,11 @@ Les branchements avec l'arduino
 
 <img src="https://media.discordapp.net/attachments/1417201872288088106/1441012036250370098/IMG_20251120_095225.jpg?ex=6921900a&is=69203e8a&hm=26c2b2b17aa88b18370961ba0bf04d6422218918c25ab8d68f46e830a55a19bd&=&format=webp&width=690&height=920" alt="" width="450" height="600">
 
-##Les branchements des composant de santé
+## Les branchements des composant de santé
 
 <img src="https://media.discordapp.net/attachments/1417201872288088106/1441012038414372874/IMG_20251120_095200.jpg?ex=6921900a&is=69203e8a&hm=753bca255a1fe58634889f157ccf667dadaf564b9e50f9ea4361d8883dbceb64&=&format=webp&width=690&height=920" alt="" width="450" height="600">
 
-##Ajout de composant suplémentaire
+## Ajout de composant suplémentaire
 
 Nous avons fait le choix d'ajouter des led pour un suivi des information cardiaque plus simple, pédagogique et parlant. En effet, lorsque Les batement du coeur sont entre inferieur a 85 la led vert est allumé. Si le batement est entre 85 et 120, la led jaune s'allume. Si le batement du coeur est supérieur à 120bpm, la led rouge s'allume.
 Ci-dessous, nous pouvons voir le montage intermédiaire (les leds ne sont pas encore connecter mais cela permet de visualiser le montage effectué): 
