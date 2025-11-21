@@ -46,4 +46,4 @@ Par conséquent:
 
 ## Les branchements avec l'arduino
 
-<img src="https://media.discordapp.net/attachments/1417201872288088106/1441012036958945404/IMG_20251120_095206.jpg?ex=6921900a&is=69203e8a&hm=af0e742754890badd1613ff1b3e2253c91ca08510b25e44cd1768ae48cf6ff36&=&format=webp&width=690&height=920" alt="" width="400" height="600">
+<img src="https://media.discordapp.net/attachments/1417201872288088106/1441012036958945404/IMG_20251120_095206.jpg?ex=6921900a&is=69203e8a&hm=af0e742754890badd1613ff1b3e2253c91ca08510b25e44cd1768ae48cf6ff36&=&format=webp&width=690&height=920" alt="" width="500" height="600">
