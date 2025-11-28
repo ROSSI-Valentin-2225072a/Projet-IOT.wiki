@@ -2,16 +2,17 @@
 
 ## Contenue des composent générique
 
-Dans ce TP nous avons utilisé un oxymètre de poul/capteur cardiaque et un capeur cardiaque (ECG) qui est sencé etre plus préci. nous verrons par la suite les avantage et utilité de chaqu'un et pour finir nous verons quelle composant et utlisable ou non dans notre proge de home Trainer.
+Dans ce TP nous avons utilisé un oxymètre et capteur cardiaque et un Electro-Cardiogramme (ECG). L'oxymètre et capteur cardiaque ainsi que l'ECG sont utilisés main dans la main pour 
+Nous verrons par la suite les avantage et utilité de chaque et pour finir nous ferons quelle composant et utilisable ou non dans notre projet de home Trainer.
 
 ### Le capteur de SPO2/capteur cardiaque (Gravity Heart rate and Oximeter Sensor V1.0.0 DFROBOT)
 
-Ce capteur nous fournie une donner sur la SPO2, c'est a dire la proportion de 02 présente dans le sang ainsi que le rythme cardiaque.
+Ce capteur nous fourni une donner sur la SPO2, c'est-à-dire la saturation en 02 du sang ainsi que le rythme cardiaque.
 Le composant sans les branchement est le suivant :
 
 <img src="https://cdn1.botland.store/109008-large_default/gravity-max30102-heart-rate-and-oximeter-sensor-dfrobot-sen0518.jpg" alt="" width="300" height="300">
 
-Afin de le connecter a l’Arduino, il a fallut le brancher a ce dernier. 
+Afin de le connecter a l’Arduino, il a fallu faire les bonnes connexions comme indiquées par la documentation constructeur. 
 Le composant et ses branchement:
 
 <img src="https://dfimg.dfrobot.com/enshop/image/data/SEN0518/Connection-Diagram-w-Arduino_0x0.png.webp" alt="" width="400" height="400">
@@ -28,7 +29,7 @@ Par conséquent:
 
 [La documentation du capteur présenté ci-dessus](https://www.dfrobot.com/product-2529.html)
 
-### Capteur cardiaque (ECG)
+### Electro-Cardiogramme (ECG)
 
 <img src="https://www.dhm-online.com/4841737-large_default/sparkfun-single-lead-heart-rate-monitor-ad8232.jpg" alt="" width="300" height="300">
 
@@ -44,19 +45,21 @@ Par conséquent:
 
 [La documentation du capteur présenté ci-dessus](https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all)
 
-Les branchements avec l'arduino
+Les branchements de l’Arduino
 
 <img src="https://media.discordapp.net/attachments/1417201872288088106/1441012036958945404/IMG_20251120_095206.jpg?ex=6921900a&is=69203e8a&hm=af0e742754890badd1613ff1b3e2253c91ca08510b25e44cd1768ae48cf6ff36&=&format=webp&width=690&height=920" alt="" width="450" height="600">
 
 <img src="https://media.discordapp.net/attachments/1417201872288088106/1441012036250370098/IMG_20251120_095225.jpg?ex=6921900a&is=69203e8a&hm=26c2b2b17aa88b18370961ba0bf04d6422218918c25ab8d68f46e830a55a19bd&=&format=webp&width=690&height=920" alt="" width="450" height="600">
 
-## Les branchements des composant de santé
+## Les branchements des capteurs de santé
 
 <img src="https://media.discordapp.net/attachments/1417201872288088106/1441012038414372874/IMG_20251120_095200.jpg?ex=6921900a&is=69203e8a&hm=753bca255a1fe58634889f157ccf667dadaf564b9e50f9ea4361d8883dbceb64&=&format=webp&width=690&height=920" alt="" width="450" height="600">
 
-## Ajout de composant suplémentaire
+## Ajout de composant supplémentaire
 
-Nous avons fait le choix d'ajouter des led pour un suivi des information cardiaque plus simple, pédagogique et parlant. En effet, lorsque Les batement du coeur sont entre inferieur a 85 la led vert est allumé. Si le batement est entre 85 et 120, la led jaune s'allume. Si le batement du coeur est supérieur à 120bpm, la led rouge s'allume.
-Ci-dessous, nous pouvons voir le montage intermédiaire (les leds ne sont pas encore connecter mais cela permet de visualiser le montage effectué): 
+Nous avons fait le choix d'ajouter des LED pour un suivi des information plus simple, pédagogique et parlant.
+En effet, lorsque le BPM du patient est inférieur à 85 la LED vert est allumée. Puis, si le BPM se trouve entre 85 et 120, la LED jaune s'allume. Enfin, si le BPM est supérieur à 120, la LED rouge s'allume.
+
+Ci-dessous, nous pouvons voir le montage intermédiaire (les LEDs ne sont pas encore connectées mais cela permet de visualiser le montage effectué): 
 
 <img src="https://media.discordapp.net/attachments/1417201872288088106/1441457471808999474/IMG_20251121_165641.jpg?ex=6921dd62&is=69208be2&hm=fdaa5279f912cdef69d6d3a4b71b24a42b6efbc998f5528a3490b8faf545873d&=&format=webp&width=788&height=1050" alt="" width="450" height="600">
