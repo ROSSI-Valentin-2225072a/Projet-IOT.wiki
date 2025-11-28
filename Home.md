@@ -1,11 +1,11 @@
-# Rendu du TP IOT avec le Home trainer
+# Rendu du TP IOT sur le Home trainer
 
-## Contenue des composent générique
+## Contenu des composants génériques
 
 Dans ce TP nous avons utilisé un oxymètre et capteur cardiaque et un Electro-Cardiogramme (ECG). L'oxymètre et capteur cardiaque ainsi que l'ECG sont utilisés main dans la main pour 
 Nous verrons par la suite les avantage et utilité de chaque et pour finir nous ferons quelle composant et utilisable ou non dans notre projet de home Trainer.
 
-### Le capteur de SPO2/capteur cardiaque (Gravity Heart rate and Oximeter Sensor V1.0.0 DFROBOT)
+### Le capteur de SPO2/rythme cardiaque (Gravity Heart rate and Oximeter Sensor V1.0.0 DFROBOT)
 
 Ce capteur nous fourni une donner sur la SPO2, c'est-à-dire la saturation en 02 du sang ainsi que le rythme cardiaque.
 Le composant sans les branchement est le suivant :
